@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "996820141444",
+    "project_id": "fitlicencjat",
+    "storage_bucket": "fitlicencjat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:996820141444:android:247128267cc6d1aa67c9d1",
+        "android_client_info": {
+          "package_name": "com.example.calorie_tracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDaFhHPYfQ3ONWHxLEZ5E5wT_QLxTu0o7s"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
