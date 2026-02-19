@@ -341,7 +341,16 @@ class _ListaPosilkowState extends State<ListaPosilkow> {
                                 decoration: BoxDecoration(color: Colors.white, borderRadius: BorderRadius.circular(15), boxShadow: [BoxShadow(color: Colors.black.withOpacity(0.03), blurRadius: 5)]),
                                 child: ListTile(
                                   title: Text(m['nazwa'] ?? "Produkt", style: const TextStyle(fontWeight: FontWeight.bold)),
-                                  subtitle: Wrap(spacing: 6, children: [_miniTag("${m['kalorie']} kcal", Colors.grey.shade700, Colors.grey.shade100), _miniTag("B: ${m['bialko']}g", Colors.blue, Colors.blue.shade50)]),
+                                  subtitle: Wrap(
+                                    spacing: 6, 
+                                    runSpacing: 4, // Dodatkowe miejsce, gdyby się nie mieściło w jednej linii
+                                    children: [
+                                      _miniTag("${m['kalorie']} kcal", Colors.grey.shade700, Colors.grey.shade100),
+                                      _miniTag("B: ${m['bialko']}g", Colors.blue, Colors.blue.shade50),
+                                      _miniTag("W: ${m['wegle']}g", Colors.orange, Colors.orange.shade50),
+                                      _miniTag("T: ${m['tluszcz']}g", Colors.red, Colors.red.shade50),
+                                    ],
+                                  ),
                                   onTap: () => Navigator.push(context, MaterialPageRoute(builder: (context) => DodajPosilek(wybranaData: _wybranaData, docId: d.id, daneEdycji: m))),
                                   trailing: IconButton(icon: const Icon(Icons.remove_circle_outline, color: Colors.redAccent), onPressed: () => d.reference.delete()),
                                 ),
